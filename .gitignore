@@ -1,0 +1,9 @@
+# data & experiment outputs
+*.parquet
+*.pkl
+*.joblib
+catboost_info/
+.env
+
+__pycache__/
+.venv/

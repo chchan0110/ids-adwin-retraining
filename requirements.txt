@@ -1,0 +1,10 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+joblib
+xgboost
+lightgbm
+catboost
+river
+matplotlib
