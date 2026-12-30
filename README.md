@@ -3,6 +3,8 @@
 [← 01 · 시계열 기반 앙상블 침입탐지](https://github.com/chchan0110/ids-ensemble-xai)　|　**IDS 연구 02**
 
 > 최형찬, 곽찬희. 「ADWIN기반 재학습 전략 비교를 통한 침입탐지시스템의 Concept Drift 대응 연구」. *2025 한국디지털콘텐츠학회 추계종합학술대회 및 대학생논문경진대회 발표 논문집*, 2025.
+>
+> 📄 [논문 원문 (PDF)](https://drive.google.com/file/d/1zHi10ZOvza3bifuihx6DAC6Ravc3vMM2/view?usp=sharing)
 
 KISTI 보안관제센터의 실제 운영 데이터를 이용해, ADWIN 드리프트 탐지에 기반한 누적 재학습과 슬라이딩 윈도우 재학습 전략의 성능과 비용을 정량적으로 비교했다.
 
